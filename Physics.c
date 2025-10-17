@@ -1,5 +1,4 @@
 //I am using the Raylib library for visualization of my physics.
-
 #include <stdio.h>
 #include <stdlib.h>
 #include <raylib.h>
